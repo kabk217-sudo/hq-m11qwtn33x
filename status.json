@@ -1,0 +1,268 @@
+{
+ "generated": 1797091350806,
+ "generated_text": "Sat 12 Dec 16:02",
+ "agents": [
+  {
+   "name": "Ultron",
+   "role": "brain",
+   "status": "🟢 Working",
+   "state": "working",
+   "task": "Sat 5 Dec: NEW Ultron tab after Iceland. Post-Iceland catch-up with Kabob + filing the phone inbox (22 Nov to 3 Dec). NOTE: every agent tab is archived, so the old IDs are dead. New tabs get made as work restarts",
+   "eta": "~1h",
+   "waiting": "Post-Iceland catch-up: stats, rota, reacts yes/no, Shorts for tonight + Sun",
+   "updated": "Sat 5 Dec"
+  },
+  {
+   "name": "Jynxzi",
+   "role": "clipper",
+   "status": "⏸️ Off",
+   "state": "off",
+   "task": "Off (tab archived 5 Dec), restarts after the next stream",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sun 6 Dec",
+   "off_reason": "tab archived"
+  },
+  {
+   "name": "Speed",
+   "role": "shorts editor",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 12 Dec: session 5 → Rage Art + Mishima kept. Review folder housekeeping rule added (#7), all Tekken excerpts in the Recycle Bin",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sat 12 Dec"
+  },
+  {
+   "name": "Joe",
+   "role": "YouTube editor",
+   "status": "⏸️ Off",
+   "state": "off",
+   "task": "Off (tab archived 5 Dec), restarts after the next stream",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sun 6 Dec",
+   "off_reason": "tab archived"
+  },
+  {
+   "name": "Case",
+   "role": "titles + thumbnails",
+   "status": "⏸️ Off",
+   "state": "off",
+   "task": "Off (tab archived 5 Dec), restarts after the next stream",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sun 6 Dec",
+   "off_reason": "tab archived"
+  },
+  {
+   "name": "Zeph",
+   "role": "viewer / shorts critic",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "Sat 12 Dec: MEME BANK 59 videos done (top 30 + 31-54 + 67-72), 11,071 memes, 385 used in 3+ videos, note rebuilt. Free quota used up for today",
+   "eta": "auto-resume Sun 08:35 (Windows task), rest of 31-100",
+   "waiting": "Tick ✅/❌/? in the Meme Bank note",
+   "updated": "Sat 12 Dec 15:05"
+  },
+  {
+   "name": "Gym",
+   "role": "coach",
+   "status": "⏸️ Paused",
+   "state": "idle",
+   "task": "Fri 11 Dec: Kabob ill since ~7 Dec, program paused (resume at Upper B, easy first session). Garmin arrived early: sync plan written (not built until he's well) + Garmin setup checklist in the Gym Plan",
+   "eta": "—",
+   "waiting": "Garmin checklist when well · buy scales",
+   "updated": "Fri 11 Dec"
+  },
+  {
+   "name": "Tekken",
+   "role": "coach",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 12 Dec: session 5 video reviewed. Habit audit baseline (top 5: panic Can Cans 12/16, get-up kick ~70%, b+3 ×19 at -19, autopilot enders, tilted rematches), combo log (new enders replace pick #1), poke baseline (1,2 only 18), 4 clips sent. Next: Mon 14 09:47 Monday Mash #125 check · habit audit again ~26 Dec",
+   "eta": "Mon 14 09:47",
+   "waiting": "RtI TO answer on UK players",
+   "updated": "Sat 12 Dec"
+  },
+  {
+   "name": "Kabob",
+   "role": "trader",
+   "status": "⏸️ Off",
+   "state": "off",
+   "task": "Off (tab archived 5 Dec), restarts after the next stream",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sun 6 Dec",
+   "off_reason": "tab archived"
+  },
+  {
+   "name": "HQ Builder",
+   "role": "dashboard",
+   "status": "⏸️ Ready",
+   "state": "off",
+   "task": "✅ Sun 6 Dec: Ultron HQ v3 live: Gym + Tekken rooms, archived agents shown as OFF (dimmed room), live call follows the newest Ultron automatically, YouTube panel for 1 react a day + 1 GTA a week. See Dashboard README",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sun 6 Dec 23:45",
+   "off_reason": "no update for 48h+"
+  }
+ ],
+ "file_updated": "Sat 12 Dec 15:26",
+ "schedule": {
+  "ok": true,
+  "days": [
+   {
+    "num": 1,
+    "day": "Mon",
+    "posts": []
+   },
+   {
+    "num": 2,
+    "day": "Tue",
+    "posts": [
+     {
+      "slot": "6pm",
+      "title": "Tekken 8 I Perfected Feng To Stop His Promotion"
+     }
+    ]
+   },
+   {
+    "num": 3,
+    "day": "Wed",
+    "posts": [
+     {
+      "slot": "1pm",
+      "title": "Elden Ring 1h40 On Malenia Btw"
+     },
+     {
+      "slot": "6pm",
+      "title": "Elden Ring Malenia Had Less Than 1%"
+     },
+     {
+      "slot": "9pm",
+      "title": "Elden Ring Bunny Ears Bet"
+     }
+    ]
+   },
+   {
+    "num": 4,
+    "day": "Thu",
+    "posts": [
+     {
+      "slot": "1pm",
+      "title": "Elden Ring Can I Put The Stream On 2x"
+     },
+     {
+      "slot": "6pm",
+      "title": "Elden Ring Break My Stride"
+     },
+     {
+      "slot": "9pm",
+      "title": "School Wifi War Veteran"
+     }
+    ]
+   },
+   {
+    "num": 5,
+    "day": "Fri",
+    "posts": []
+   },
+   {
+    "num": 6,
+    "day": "Sat",
+    "posts": []
+   },
+   {
+    "num": 7,
+    "day": "Sun",
+    "posts": []
+   }
+  ],
+  "bank": 6
+ },
+ "config": {
+  "followers": 41,
+  "followers_needed": 25,
+  "affiliate_avg3_days": 4,
+  "affiliate_needed": 4,
+  "affiliate_note": "Fri 13 + Sat 14 both averaged 3. Should be 4/4 once Twitch updates (1-2 days). Watch for the invite email.",
+  "affiliate_deadline": "done",
+  "affiliate_deadline_date": "2026-11-23",
+  "next_stream": "Sun 6 Dec - Elden Ring + reacts (7-11pm)",
+  "next_stream_iso": "2026-12-06T19:00:00",
+  "week_streams": [
+   "Sun 6 Elden Ring + reacts 7-11pm",
+   "Tue 8 GTA 6 + reacts 7-11pm",
+   "Wed 9 Tekken (Road to Tekken King) + reacts 7-11pm",
+   "Thu 10 Horror + reacts 9pm-12am",
+   "Sat 12 GTA 6 + reacts 7-11pm"
+  ],
+  "slots": [
+   "1pm",
+   "3:30pm",
+   "6pm",
+   "9pm",
+   "11pm"
+  ],
+  "shorts_per_day": 5,
+  "message": "Back from Iceland. TEKKEN KING hit on PC (5 Dec)! Reacts hour back every stream.",
+  "youtube_schedule": [
+   {
+    "date": "2026-11-18",
+    "time": "6:30pm",
+    "title": "DC Never Gave James Gunn A Chance (react)",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-19",
+    "time": "6:30pm",
+    "title": "SEGA Finally Made The Sonic Anime We Wanted (moved from Tue)",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-20",
+    "time": "6:30pm",
+    "title": "How JiDion Finally Got EDP445 Arrested (react) - upload Fri",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-28",
+    "time": "6:30pm",
+    "title": "GTA 6 We Robbed The Impound (Ep 9) - last daily GTA ep (now 1 GTA video/week, reacts first)",
+    "status": "posted"
+   }
+  ],
+  "youtube_slot": "6:30pm",
+  "youtube_red_days": 3,
+  "gym_bench_kg": 65,
+  "gym_bench_goal_kg": 100,
+  "gym_bench_next_kg": 80,
+  "tekken_rank": "Tekken King",
+  "affiliate_done": true,
+  "last5_avg_viewers": null,
+  "twitch_goal_followers": 50,
+  "twitch_goal_avg_viewers": 5,
+  "yt_subs": 35,
+  "yt_longform_hours": 15.7,
+  "yt_hours_updated": "13 Nov"
+ },
+ "call": {
+  "active": false,
+  "last": 1797090314913
+ },
+ "events": [],
+ "growth": {
+  "affiliate_done": true,
+  "yt_subs": 37,
+  "yt_subs_auto": true,
+  "yt_subs_at": 1797090150821,
+  "yt_longform_hours": 15.7,
+  "yt_hours_updated": "13 Nov",
+  "twitch_followers": 41,
+  "last5_avg_viewers": null,
+  "twitch_goal_followers": 50,
+  "twitch_goal_avg_viewers": 5
+ },
+ "published": true
+}
