@@ -1,0 +1,245 @@
+{
+ "generated": 1796576550697,
+ "generated_text": "Sun 06 Dec 17:02",
+ "agents": [
+  {
+   "name": "Ultron",
+   "role": "brain",
+   "status": "🟢 Working",
+   "state": "working",
+   "task": "Sat 5 Dec: NEW Ultron tab after Iceland. Post-Iceland catch-up with Kabob + filing the phone inbox (22 Nov to 3 Dec). NOTE: every agent tab is archived, so the old IDs are dead. New tabs get made as work restarts",
+   "eta": "~1h",
+   "waiting": "Post-Iceland catch-up: stats, rota, reacts yes/no, Shorts for tonight + Sun",
+   "updated": "Sat 5 Dec"
+  },
+  {
+   "name": "Jynxzi",
+   "role": "clipper",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 21 Nov GTA 6 VOD (2 split files A+B) transcribed → words.json to Joe + NEVER USE ranges; 15 picks → Speed (top: clothes-shop 'closed due to a robbery' arc, karma system, 'am I the goat' crash, [amount] chase → WASTED, [amount]robbery, makeover → violence) for the post-Iceland bank",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sat 21 Nov 22:55"
+  },
+  {
+   "name": "Speed",
+   "role": "shorts editor",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 5 Dec: music fix: SoundCloud was inside the game track of the Tekken recording. TK (Sun 9pm) + Paul (Mon 1pm) re-rendered without it, replaced in place in TT + Sent to TT, Whisper-verified clean. New standing rule in the Style Guide: check every clip for music",
+   "eta": "—",
+   "waiting": "Fix the OBS audio (game via Application Audio Capture, SoundCloud off the game track) · add a trending sound to both Tekken Shorts",
+   "updated": "Sat 5 Dec 22:20"
+  },
+  {
+   "name": "Joe",
+   "role": "YouTube editor",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ GTA 6 Ep7 v2 (15.0m), Ep8 (15.4m), Ep9 v2 (20.7m) Zeph-passed, in [folder] Bank (only finals left). Case doing thumbs. Next VOD after Iceland",
+   "eta": "—",
+   "waiting": "",
+   "updated": "Sat 21 Nov 23:25"
+  },
+  {
+   "name": "Case",
+   "role": "titles + thumbnails",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "Fri 20 Nov: DONE. Ep2 NEW STYLE swap pack ready for Sat morning (Zeph: bar 8 / window 8 / wreck 7.5, in 'STUDIO SWAP SAT'); Ep1 keeps the live set; Ep3/Ep4 new-style sets built + scored and banked (Review Tonight). Next: Fri/Sat GTA episodes when Joe sends them, same new style, fresh faces per video via Ultron",
+   "eta": "—",
+   "waiting": "Kabob: Studio swap Ep2 Sat morning · fresh faces per new video",
+   "updated": "Fri 20 Nov"
+  },
+  {
+   "name": "Zeph",
+   "role": "viewer / shorts critic",
+   "status": "⏸️ Idle",
+   "state": "idle",
+   "task": "✅ Sat 21 Nov: GTA Ep 7-9 cleared for bank (7 / 6.5 / 7). All Shorts + episodes in queue checked",
+   "eta": "—",
+   "waiting": "Piss Bottle post or bin? · Yes/no on 4 pending memes",
+   "updated": "Sat 21 Nov"
+  },
+  {
+   "name": "Gym",
+   "role": "coach",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 5 Dec: Upper A card · Whisper (296 videos) · Gym Brain v2 · phone Sunday check-in routine · bulk rate +0.2-0.35 kg/wk · no-scales handling · Bench research → tweaks APPROVED (phone applies them Sun 20 Dec + Sun 3 Jan). Next: Gym Log from phone check-ins; Garmin sync Mon 14 Dec",
+   "eta": "—",
+   "waiting": "Buy scales (Renpho A005 + Salter Arc food scale)",
+   "updated": "Sat 5 Dec 20:30"
+  },
+  {
+   "name": "Tekken",
+   "role": "coach",
+   "status": "⏸️ Ready",
+   "state": "idle",
+   "task": "✅ Sat 5 Dec 21:10: 🏆 Kabob hit TEKKEN KING on PC (Kishin → Bushin → TK in one session, 16-6). Review + ratings + top 3 fixes + 8 clips sent to Ultron (Tekken Log). Next: Mon weekly run (stats + Week 2 card)",
+   "eta": "—",
+   "waiting": "Decide new Tekken targets (Emperor → God → God Supreme, EU online tournament in Jan) · test db+1+2 low parry",
+   "updated": "Sat 5 Dec 21:10"
+  },
+  {
+   "name": "Kabob",
+   "role": "trader",
+   "status": "Ã¢ÂÂ¸Ã¯Â¸Â Idle",
+   "state": "idle",
+   "task": "Ã¢Å“â€¦ Halal AI Shortlist done (Thu 12 Nov 23:40) Ã¢â€ â€™ Halal AI Shortlist note (Trader folder), for the Mon 16 Nov review. Learn Day 1 done earlier (IFG 375/375)",
+   "eta": "Ã¢â‚¬â€",
+   "waiting": "Ã¢â‚¬â€",
+   "updated": "Fri 13 Nov"
+  },
+  {
+   "name": "HQ Builder",
+   "role": "dashboard",
+   "status": "Ã¢ÂÂ¸Ã¯Â¸Â Idle",
+   "state": "idle",
+   "task": "Ã¢Å“â€¦ Ultron HQ v2 live: 12-room pixel office (meeting room call screen, edit bay, research, break room, bunks), posting schedule + affiliate panel, phone version on GitHub Pages (auto-publish every 5 min). See Dashboard README",
+   "eta": "Ã¢â‚¬â€",
+   "waiting": "Ã¢â‚¬â€",
+   "updated": "Tue 10 Nov 13:29"
+  }
+ ],
+ "file_updated": "Sat 05 Dec 22:15",
+ "schedule": {
+  "ok": true,
+  "days": [
+   {
+    "num": 1,
+    "day": "Mon",
+    "posts": [
+     {
+      "slot": "1pm",
+      "title": "Tekken 8 Reverse Sweep Vs Paul"
+     }
+    ]
+   },
+   {
+    "num": 2,
+    "day": "Tue",
+    "posts": []
+   },
+   {
+    "num": 3,
+    "day": "Wed",
+    "posts": []
+   },
+   {
+    "num": 4,
+    "day": "Thu",
+    "posts": []
+   },
+   {
+    "num": 5,
+    "day": "Fri",
+    "posts": []
+   },
+   {
+    "num": 6,
+    "day": "Sat",
+    "posts": []
+   },
+   {
+    "num": 7,
+    "day": "Sun",
+    "posts": [
+     {
+      "slot": "1pm",
+      "title": "GTA 6 Called Me Out For Not Working Out"
+     },
+     {
+      "slot": "6pm",
+      "title": "GTA 6 Said The Name"
+     },
+     {
+      "slot": "9pm",
+      "title": "Tekken 8 Kishin To Tekken King In One Night"
+     }
+    ]
+   }
+  ],
+  "bank": 3
+ },
+ "config": {
+  "followers": 41,
+  "followers_needed": 25,
+  "affiliate_avg3_days": 4,
+  "affiliate_needed": 4,
+  "affiliate_note": "Fri 13 + Sat 14 both averaged 3. Should be 4/4 once Twitch updates (1-2 days). Watch for the invite email.",
+  "affiliate_deadline": "done",
+  "affiliate_deadline_date": "2026-11-23",
+  "next_stream": "Sun 6 Dec - Elden Ring + reacts (7-11pm)",
+  "next_stream_iso": "2026-12-06T19:00:00",
+  "week_streams": [
+   "Sun 6 Elden Ring + reacts 7-11pm",
+   "Tue 8 GTA 6 + reacts 7-11pm",
+   "Wed 9 Tekken (Road to Tekken King) + reacts 7-11pm",
+   "Thu 10 Horror + reacts 9pm-12am",
+   "Sat 12 GTA 6 + reacts 7-11pm"
+  ],
+  "slots": [
+   "1pm",
+   "3:30pm",
+   "6pm",
+   "9pm",
+   "11pm"
+  ],
+  "shorts_per_day": 5,
+  "message": "Back from Iceland. TEKKEN KING hit on PC (5 Dec)! Reacts hour back every stream.",
+  "youtube_schedule": [
+   {
+    "date": "2026-11-18",
+    "time": "6:30pm",
+    "title": "DC Never Gave James Gunn A Chance (react)",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-19",
+    "time": "6:30pm",
+    "title": "SEGA Finally Made The Sonic Anime We Wanted (moved from Tue)",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-20",
+    "time": "6:30pm",
+    "title": "How JiDion Finally Got EDP445 Arrested (react) - upload Fri",
+    "status": "posted"
+   },
+   {
+    "date": "2026-11-28",
+    "time": "6:30pm",
+    "title": "GTA 6 We Robbed The Impound (Ep 9) - last daily GTA ep (now 1 GTA video/week, reacts first)",
+    "status": "posted"
+   }
+  ],
+  "youtube_slot": "6:30pm",
+  "affiliate_done": true,
+  "last5_avg_viewers": null,
+  "twitch_goal_followers": 50,
+  "twitch_goal_avg_viewers": 5,
+  "yt_subs": 35,
+  "yt_longform_hours": 15.7,
+  "yt_hours_updated": "13 Nov"
+ },
+ "call": {
+  "active": false,
+  "last": 1796574216150
+ },
+ "events": [],
+ "growth": {
+  "affiliate_done": true,
+  "yt_subs": 35,
+  "yt_subs_auto": true,
+  "yt_subs_at": 1796576550720,
+  "yt_longform_hours": 15.7,
+  "yt_hours_updated": "13 Nov",
+  "twitch_followers": 41,
+  "last5_avg_viewers": null,
+  "twitch_goal_followers": 50,
+  "twitch_goal_avg_viewers": 5
+ },
+ "published": true
+}
